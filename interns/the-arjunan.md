@@ -1,13 +1,13 @@
-# Your full name
+Arjunan.V
 
-- **Track:** Your track
-- **Internship starts:** Month Year
-- **GitHub:** @your-username
+- **Track:** Backend Development
+- **Internship starts:** December 2026
+- **GitHub:** @the-arjunan
 
 ## What I want to learn
 
-Write two or three sentences, in your own words.
+I want working experience of real-world projects and collaborative development workflows using Git and GitHub. I am also excited to strengthen my JavaScript fundamentals.
 
 ## Something about me
 
-One thing you enjoy outside of code.
+Outside of code, I enjoy riding in bikes, and exploring about things.
